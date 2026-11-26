@@ -1,0 +1,1 @@
+{"description":"A one-line pitch for the worst pizza topping imaginable: warm dryer lint, sold with a straight face.","license":"MIT","main":"main.ts","name":"worst-pizza-topping","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
